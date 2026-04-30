@@ -8,9 +8,9 @@
 
 ### 🧑‍💻 About Me
 
-I'm a passionate **DevOps Engineer** who loves building scalable applications and automating everything from code to cloud.
+I'm a passionate **DevOps Engineer** who loves scaling applications and automating everything from code to cloud.
 
-- 🔭 Currently working on **cloud-native deployments on AWS EKS**
+- 🔭 Currently working on **cloud-native deployments**
 - 🌱 Learning **Kubernetes advanced patterns** & **GitOps**
 - 💡 Interested in **CI/CD pipelines, containerization, and distributed systems**
 - 📍 Based in **India**
@@ -33,6 +33,7 @@ I'm a passionate **DevOps Engineer** who loves building scalable applications an
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azure-devops&logoColor=white)
 
 ---
 
